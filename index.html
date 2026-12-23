@@ -698,7 +698,7 @@ const ESTADOS = {
 };
 const ORDEN = ['avance','interes','contacto','respuesta','no'];
 const plural = (n,a,b) => `${n} ${n===1?a:b}`;
-const FONDO_LOGO = {'500 Global':'500','401 Accelerator':'a401','ADN vc':'adn','ALIVE Ventures':'alive','Blackhorn Ventures':'blackhorn','BVC':'bvc','Canary':'canary','Carao Ventures':'carao','Community Investment Management':'cim','DILA Capital':'dila','EWA Capital':'ewa','Forgepoint Capital':'forgepoint','iThink VC':'ithink','LUCHA':'lucha','Mundi Ventures':'mundi'};
+const FONDO_LOGO = {'500 Global':'500','401 Accelerator':'a401','ADN vc':'adn','ALIVE Ventures':'alive','Blackhorn Ventures':'blackhorn','BVC':'bvc','Canary':'canary','Carao Ventures':'carao','Community Investment Management':'cim','DILA Capital':'dila','EWA Capital':'ewa','Forgepoint Capital':'forgepoint','iThink VC':'ithink','LUCHA':'lucha','Mundi Ventures':'mundi','Zetta Ventures':'zetta'};
 const LOGO_CLARO = ['Mundi Ventures','401 Accelerator'];
 const logoBox = (w,h,dark) => `width:${w}px;height:${h}px;padding:5px;border-radius:8px;border:1px solid #DDD6E6;background:${dark?'#211B29':'#fff'};color:#6E4A8A;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;flex:none;overflow:hidden;`;
 const fondoLogo = (g,w,h) => ({logo: FONDO_LOGO[g] ? `logos/gps/${FONDO_LOGO[g]}.png` : '', initials: FONDO_LOGO[g] ? '' : g.split(' ').map(x=>x[0]).join('').slice(0,2), logoStyle: logoBox(w,h,LOGO_CLARO.includes(g))});
